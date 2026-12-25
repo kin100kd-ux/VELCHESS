@@ -1,0 +1,563 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101923">
+  <meta name="description" content="VELCHESS - Think. Plan. Conquer. Play chess, improve your skills and challenge players.">
+  <title>VELCHESS — Think. Plan. Conquer.</title>
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+  <div class="app">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" data-page="home">
+        <span class="brand-icon">♞</span>
+        <span>VEL<span>CHESS</span></span>
+      </a>
+
+      <div class="nav-label">MENU</div>
+
+      <nav class="navigation">
+        <button class="nav-item active" data-page="home">
+          <span>⌂</span> Home
+        </button>
+        <button class="nav-item" data-page="play">
+          <span>♟</span> Play Chess
+        </button>
+        <button class="nav-item" data-page="puzzles">
+          <span>♙</span> Puzzles
+        </button>
+        <button class="nav-item" data-page="learn">
+          <span>▤</span> Learn
+        </button>
+        <button class="nav-item" data-page="analysis">
+          <span>⌁</span> Analysis
+        </button>
+                <button class="nav-item" data-page="owner">
+          <span>♛</span> Owner Panel
+        </button>
+      </nav>
+
+      <div class="nav-label">COMMUNITY</div>
+
+      <nav class="navigation">
+        <button class="nav-item" data-page="leaderboard">
+          <span>♛</span> Leaderboard
+        </button>
+        <button class="nav-item" data-page="friends">
+          <span>♙</span> Friends
+        </button>
+        <button class="nav-item" data-page="tournaments">
+          <span>🏆</span> Tournaments
+        </button>
+      </nav>
+
+      <div class="nav-label">ACCOUNT</div>
+
+      <nav class="navigation">
+        <button class="nav-item" data-page="profile">
+          <span>◉</span> My Profile
+        </button>
+        <button class="nav-item" data-page="settings">
+          <span>⚙</span> Settings
+        </button>
+      </nav>
+
+      <div class="staff-section">
+        <div class="nav-label">STAFF AREA</div>
+        <button class="nav-item staff-link" data-page="moderator">
+          <span>⬡</span> Moderator Panel
+        </button>
+        <button class="nav-item founder-link" data-page="founder">
+          <span>♔</span> Founder Panel
+        </button>
+        <p class="staff-note">Staff interfaces are previews. Access requires server-side authorization in the production version.</p>
+      </div>
+
+      <div class="sidebar-bottom">
+        <div class="online-indicator"></div>
+        <span>VELCHESS PLATFORM</span>
+        <span class="version">v1.0</span>
+      </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main">
+
+      <header class="topbar">
+        <button class="menu-toggle" id="menuToggle">☰</button>
+
+        <div class="breadcrumb">
+          VELCHESS <span>/</span> <strong id="breadcrumb">Dashboard</strong>
+        </div>
+
+        <div class="top-actions">
+          <button class="icon-button" title="Notifications">♧</button>
+          <button class="login-button" id="loginButton">Sign in</button>
+          <button class="register-button" id="registerButton">Create account</button>
+        </div>
+      </header>
+
+      <!-- HOME -->
+      <section class="page active" id="home">
+        <div class="welcome-row">
+          <div>
+            <div class="eyebrow">WELCOME TO VELCHESS</div>
+            <h1>Make your next move.</h1>
+            <p class="subtitle">Think ahead. Improve your game. Become a better player.</p>
+          </div>
+          <div class="date-label" id="today"></div>
+        </div>
+
+        <div class="hero">
+          <div class="hero-content">
+            <div class="hero-tag">♞ YOUR NEXT CHALLENGE AWAITS</div>
+            <h2>Every move<br>has a purpose.</h2>
+            <p>Challenge yourself, sharpen your strategy and discover what you're capable of.</p>
+            <button class="primary-button" data-page="play">Play chess <span>→</span></button>
+          </div>
+          <div class="hero-board" aria-label="Decorative chessboard">
+            <div class="mini-board">
+              <span>♜</span><span>♞</span><span>♝</span><span>♛</span>
+              <span>♟</span><span>♟</span><span>♟</span><span>♟</span>
+              <span>♟</span><span>♟</span><span>♟</span><span>♟</span>
+              <span>♙</span><span>♙</span><span>♙</span><span>♙</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow">YOUR CHESS JOURNEY</div>
+            <h2>Explore VELCHESS</h2>
+          </div>
+        </div>
+
+        <div class="feature-grid">
+          <button class="feature-card" data-page="play">
+            <div class="feature-icon green">♟</div>
+            <h3>Play Chess</h3>
+            <p>Start a match and test your strategy.</p>
+            <span class="card-link">Start playing →</span>
+          </button>
+
+          <button class="feature-card" data-page="puzzles">
+            <div class="feature-icon purple">♙</div>
+            <h3>Puzzles</h3>
+            <p>Train your tactics and sharpen your mind.</p>
+            <span class="card-link">Solve puzzles →</span>
+          </button>
+
+          <button class="feature-card" data-page="learn">
+            <div class="feature-icon orange">▤</div>
+            <h3>Learn Chess</h3>
+            <p>Explore openings, strategies and endgames.</p>
+            <span class="card-link">Start learning →</span>
+          </button>
+
+          <button class="feature-card" data-page="analysis">
+            <div class="feature-icon blue">⌁</div>
+            <h3>Game Analysis</h3>
+            <p>Review your games and discover improvements.</p>
+            <span class="card-link">Analyze games →</span>
+          </button>
+        </div>
+
+        <div class="dashboard-grid">
+          <div class="panel">
+            <div class="panel-heading">
+              <div>
+                <div class="eyebrow">YOUR PERFORMANCE</div>
+                <h3>Player statistics</h3>
+              </div>
+              <span class="muted-tag">Demo data</span>
+            </div>
+
+            <div class="stats-grid">
+              <div class="stat">
+                <span>Rapid ELO</span>
+                <strong>1200</strong>
+                <small>Starting example</small>
+              </div>
+              <div class="stat">
+                <span>Games played</span>
+                <strong>0</strong>
+                <small>Awaiting first game</small>
+              </div>
+              <div class="stat">
+                <span>Win rate</span>
+                <strong>—</strong>
+                <small>No games yet</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel">
+            <div class="panel-heading">
+              <div>
+                <div class="eyebrow">COMMUNITY</div>
+                <h3>Top players</h3>
+              </div>
+              <button class="text-button" data-page="leaderboard">View all →</button>
+            </div>
+
+            <div class="empty-state">
+              <span>♛</span>
+              <p>Our leaderboard is waiting for its first players.</p>
+            </div>
+          </div>
+        </div>
+
+        <footer>
+          <span>© 2026 VELCHESS</span>
+          <span>THINK. PLAN. CONQUER.</span>
+        </footer>
+      </section>
+
+      <!-- OTHER PAGES -->
+     <section class="page" id="play">
+
+    <div class="chess-page">
+
+        <div class="chess-header">
+            <div>
+                <h1>Play Chess</h1>
+                <p>Challenge your mind. Make your move.</p>
+            </div>
+            <span class="game-status" id="gameStatus">
+                White to move
+            </span>
+        </div>
+
+        <div class="chess-layout">
+
+         
+<div class="board-container">
+
+    <!-- BLACK PLAYER -->
+    <div class="player-card black-player">
+        <div class="player-avatar">♟</div>
+        <div class="player-details">
+            <strong>VELCHESS Bot</strong>
+            <span>Black · 1200 ELO</span>
+        </div>
+        <div class="player-clock" id="blackClock">10:00</div>
+    </div>
+
+    <!-- CHESSBOARD -->
+    <div id="chessBoard" class="chess-board"></div>
+
+    <!-- WHITE PLAYER -->
+    <div class="player-card white-player">
+        <div class="player-avatar">♙</div>
+        <div class="player-details">
+            <strong>You</strong>
+            <span>White · 1200 ELO</span>
+        </div>
+        <div class="player-clock active-clock" id="whiteClock">10:00</div>
+    </div>
+
+    <!-- BOARD CONTROLS -->
+    <div class="board-controls">
+        <button id="undoMove">Undo</button>
+        <button id="restartGame">Restart</button>
+    </div>
+
+</div>
+
+
+            <aside class="game-info">
+                <h2>Game Information</h2>
+                <p id="turnInfo">White's turn</p>
+
+                <div class="move-history">
+                    <h3>Move History</h3>
+                    <div id="moveHistory">
+                        No moves yet.
+                    </div>
+                </div>
+            </aside>
+
+        </div>
+
+    </div>
+
+</section>
+      <section class="page" id="puzzles">
+        <div class="eyebrow">TACTICAL TRAINING</div>
+        <h1>Chess Puzzles</h1>
+        <p class="subtitle">Improve your calculation and tactical vision.</p>
+        <div class="placeholder-panel"><span>♙</span><h3>Puzzle training is coming soon.</h3><p>We're preparing tactical challenges for VELCHESS players.</p></div>
+      </section>
+
+      <section class="page" id="learn">
+        <div class="eyebrow">IMPROVE YOUR GAME</div>
+        <h1>Learn Chess</h1>
+        <p class="subtitle">Build your knowledge from the opening to the endgame.</p>
+        <div class="placeholder-panel"><span>▤</span><h3>Your chess academy awaits.</h3><p>Lessons, opening guides and endgame training are planned.</p></div>
+      </section>
+
+      <section class="page" id="analysis">
+        <div class="eyebrow">GAME REVIEW</div>
+        <h1>Analysis</h1>
+        <p class="subtitle">Understand your decisions and improve your strategy.</p>
+        <div class="placeholder-panel"><span>⌁</span><h3>Analysis tools are coming soon.</h3><p>Engine evaluations and move reviews will be available here.</p></div>
+      </section>
+
+      <section class="page" id="leaderboard">
+        <div class="eyebrow">GLOBAL RANKINGS</div>
+        <h1>Leaderboard</h1>
+        <p class="subtitle">Discover the strongest VELCHESS players.</p>
+        <div class="placeholder-panel"><span>♛</span><h3>The competition starts soon.</h3><p>Rankings will appear when rated games are available.</p></div>
+      </section>
+
+      <section class="page" id="friends">
+        <div class="eyebrow">COMMUNITY</div>
+        <h1>Friends</h1>
+        <p class="subtitle">Connect and challenge other players.</p>
+        <div class="placeholder-panel"><span>♙</span><h3>Your community starts here.</h3><p>Friend requests and player connections are planned.</p></div>
+      </section>
+
+      <section class="page" id="tournaments">
+        <div class="eyebrow">COMPETITIVE PLAY</div>
+        <h1>Tournaments</h1>
+        <p class="subtitle">Compete, improve and earn your place.</p>
+        <div class="placeholder-panel"><span>🏆</span><h3>Tournaments are coming soon.</h3><p>Organized chess competitions will be hosted here.</p></div>
+      </section>
+
+      <section class="page" id="profile">
+        <div class="eyebrow">PLAYER ACCOUNT</div>
+        <h1>My Profile</h1>
+        <p class="subtitle">Your VELCHESS identity and chess journey.</p>
+        <div class="placeholder-panel"><span>◉</span><h3>Sign in to access your profile.</h3><p>Real player profiles will be connected to our account system.</p><button class="primary-button" id="profileLogin">Sign in</button></div>
+      </section>
+
+      <section class="page" id="settings">
+        <div class="eyebrow">PREFERENCES</div>
+        <h1>Settings</h1>
+        <p class="subtitle">Customize your VELCHESS experience.</p>
+        <div class="placeholder-panel"><span>⚙</span><h3>Settings are coming soon.</h3></div>
+      </section>
+
+      <section class="page" id="moderator">
+        <div class="eyebrow">STAFF AREA</div>
+        <h1>Moderator Panel</h1>
+        <p class="subtitle">Moderation tools and player safety.</p>
+        <div class="placeholder-panel"><span>⬡</span><h3>Moderator access required.</h3><p>This is a frontend preview. Actual permissions will be verified by our backend.</p></div>
+      </section>
+
+   
+<section class="page" id="founder">
+
+  <div class="eyebrow">VELCHESS ADMINISTRATION</div>
+  <h1>Founder Control Panel</h1>
+  <p class="subtitle">
+    Welcome to the VELCHESS Founder dashboard.
+  </p>
+
+  <!-- FOUNDER IDENTITY -->
+  <div class="panel founder-identity">
+    <div class="founder-crown">♔</div>
+    <div>
+      <span class="eyebrow">PLATFORM OWNER</span>
+      <h2>Permanent Founder</h2>
+      <p>VELCHESS Original Founder</p>
+      <span class="founder-status">PERMANENT OWNERSHIP</span>
+    </div>
+  </div>
+
+  <!-- PLATFORM OVERVIEW -->
+  <div class="section-heading">
+    <h2>Platform Overview</h2>
+  </div>
+
+  <div class="stats-grid">
+    <div class="stat">
+      <span>Total Users</span>
+      <strong>0</strong>
+      <small>Demo data</small>
+    </div>
+    <div class="stat">
+      <span>Moderators</span>
+      <strong>0</strong>
+      <small>Demo data</small>
+    </div>
+    <div class="stat">
+      <span>Platform Status</span>
+      <strong>Online</strong>
+      <small>Local prototype</small>
+    </div>
+  </div>
+
+  <!-- MANAGEMENT -->
+  <div class="section-heading">
+    <h2>Management</h2>
+  </div>
+
+  <div class="feature-grid">
+
+    <div class="feature-card">
+      <div class="feature-icon green">♙</div>
+      <h3>User Management</h3>
+      <p>Manage player accounts and review user activity.</p>
+      <span class="muted-tag">Backend integration pending</span>
+    </div>
+
+    <div class="feature-card">
+      <div class="feature-icon purple">⬡</div>
+      <h3>Moderator Management</h3>
+      <p>Manage moderator appointments and permissions.</p>
+      <span class="muted-tag">Backend integration pending</span>
+    </div>
+
+    <div class="feature-card">
+      <div class="feature-icon orange">♜</div>
+      <h3>Security & Audit Logs</h3>
+      <p>Review administrative actions and platform security.</p>
+      <span class="muted-tag">Backend integration pending</span>
+    </div>
+
+  </div>
+
+<!-- MODERATOR MANAGEMENT CENTER -->
+<div class="panel moderator-management">
+
+  <div class="panel-heading">
+    <div>
+      <div class="eyebrow">STAFF ADMINISTRATION</div>
+      <h2>Moderator Management</h2>
+    </div>
+    <span class="muted-tag">Founder controls</span>
+  </div>
+
+  <p class="subtitle">
+    Manage moderator roles and review player information.
+  </p>
+
+  <div class="moderator-search">
+    <input
+      type="text"
+      id="moderatorSearch"
+      placeholder="Search username..."
+    >
+  </div>
+
+  <div class="moderator-table">
+
+    <div class="moderator-table-header">
+      <span>PLAYER</span>
+      <span>RATING</span>
+      <span>ROLE</span>
+      <span>ACTION</span>
+    </div>
+
+    <div id="moderatorUserList">
+      <p class="empty-state">
+        Loading demo accounts...
+      </p>
+    </div>
+
+  </div>
+
+  <p class="staff-note">
+    Demo management only. Real account permissions
+    require secure backend authorization.
+  </p>
+
+</div>
+<!-- END MODERATOR MANAGEMENT -->
+
+  <div class="staff-note">
+    Founder controls are currently a frontend preview.
+    Permanent Founder protection and role permissions must
+    be enforced by the secure backend.
+  </div>
+
+</section>
+
+
+    </main>
+  </div>
+
+  <!-- ACCOUNT MODAL PREVIEW -->
+  
+<!-- VELCHESS ACCOUNT MODAL -->
+<div class="modal-overlay" id="accountModal">
+  <div class="modal">
+    <button class="modal-close" id="modalClose">×</button>
+
+    <div class="brand modal-brand">
+      <span class="brand-icon">♞</span> VELCHESS
+    </div>
+
+    <div class="eyebrow">PLAYER ACCOUNT</div>
+    <h2 id="modalTitle">Welcome back.</h2>
+    <p class="subtitle" id="modalSubtitle">
+      Login to your VELCHESS account.
+    </p>
+
+    <form id="accountForm">
+      <div id="usernameGroup">
+        <label for="username">Username</label>
+        <input
+          id="username"
+          type="text"
+          placeholder="Your username"
+          minlength="3"
+          maxlength="20"
+        >
+      </div>
+
+      <label for="email">Email address</label>
+      <input
+        id="email"
+        type="email"
+        placeholder="you@example.com"
+        required
+      >
+
+      <label for="password">Password</label>
+      <input
+        id="password"
+        type="password"
+        placeholder="Enter your password"
+        minlength="8"
+        required
+      >
+
+      <p class="form-note" id="authMessage">
+        Your account is protected by Supabase authentication.
+      </p>
+
+      <button
+        class="primary-button full-button"
+        type="submit"
+        id="authSubmit"
+      >
+        Login
+      </button>
+    </form>
+
+    <p class="form-note">
+      <span id="authSwitchText">New to VELCHESS?</span>
+      <button type="button" id="authSwitch">
+        Create an account
+      </button>
+    </p>
+  </div>
+</div>
+<!-- END VELCHESS ACCOUNT MODAL -->
+
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/supabase.js"></script>
+<script src="js/app.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/chess.js/0.10.3/chess.min.js"></script>
+<script src="js/chess.js"></script>
+</body>
+</html>
